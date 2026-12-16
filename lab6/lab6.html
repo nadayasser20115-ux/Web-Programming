@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Sign Up Form</title>
+
+    <link rel="stylesheet" href="lab6.css">
+    <script src="lab6.js" defer></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Create Username</h1>
+
+        <form>
+
+            <label for="username">Username:</label>
+
+            <input
+                type="text"
+                id="username"
+                minlength="5"
+                required
+                placeholder="Enter your username"
+            >
+
+            <div id="feedback"></div>
+
+            <button type="submit" id="submitBtn" disabled>
+                Submit
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
