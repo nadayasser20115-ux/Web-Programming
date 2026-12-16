@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Compass Game</title>
+
+    <link rel="stylesheet" href="lab5.css">
+    <script src="lab5.js" defer></script>
+</head>
+
+<body>
+
+    <h1>Compass Game</h1>
+
+    <p>
+        The direction letters on the "compass" are scrambled.
+        Press the arrows to properly position the direction letters.
+    </p>
+
+  <div id="compass">
+
+    <!-- First Row -->
+    <div>
+        <div>
+            <button id="arrow1" class="diagonal" disabled>↔</button>
+        </div>
+
+        <div id="top" class="letter"></div>
+
+        <div></div>
+    </div>
+
+    <!-- Second Row -->
+    <div>
+        <div id="left" class="letter"></div>
+
+        <div>
+            <button id="arrow2" disabled>↔</button>
+        </div>
+
+        <div id="right" class="letter"></div>
+    </div>
+
+    <!-- Third Row -->
+    <div>
+        <div></div>
+
+        <div id="bottom" class="letter"></div>
+
+        <div>
+            <button id="arrow3" class="diagonal" disabled>↔</button>
+        </div>
+    </div>
+
+</div>
+
+    <p>
+        To restart the game, press <i>Restart</i>, enter N, S, E,
+        and W in any order in the boxes below, and then press <i>Update</i>.
+    </p>
+
+    <button id="restart">Restart</button>
+
+    <br><br>
+
+    Top:
+    <input type="text" id="topInput" maxlength="1" size="1" disabled>
+
+    Left:
+    <input type="text" id="leftInput" maxlength="1" size="1" disabled>
+
+    Right:
+    <input type="text" id="rightInput" maxlength="1" size="1" disabled>
+
+    Bottom:
+    <input type="text" id="bottomInput" maxlength="1" size="1" disabled>
+
+    <br><br>
+
+    <button id="update" disabled>Update</button>
+
+    <noscript>
+        <p style="color:red">
+            JavaScript is disabled. Please enable JavaScript to play this game.
+        </p>
+    </noscript>
+
+</body>
+</html>
